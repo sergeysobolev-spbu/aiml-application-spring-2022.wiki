@@ -22,8 +22,11 @@ All teams shall implement TSP (Travelling Salesman Problem) solution in Python u
 ## Input
 
 Nodes are defined by their coordinates (X, Y)
+
 Inputs are defined as a text file with the following format
+
 Line 1: number of nodes 
+
 Line 2 - N: node coordinate - X Y (one node per line).
 
 ## Example
