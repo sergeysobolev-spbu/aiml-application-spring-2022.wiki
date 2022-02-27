@@ -12,9 +12,10 @@ Welcome to the aiml-application-spring-2022 wiki!
 All teams shall implement TSP (Travelling Salesman Problem) solution in Python using different methods
 
 * Team 1: neural networks
-* Team 2: genetic algorithm
+* Team 2: mixed-integer linear programming (MILP) 
 * Team 3: simulated annealing
-* Team 4: mixed-integer linear programming (MILP) 
+* Team 4: genetic algorithm
+
 
 # Interface
 
