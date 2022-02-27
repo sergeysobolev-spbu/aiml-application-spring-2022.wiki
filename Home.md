@@ -29,7 +29,7 @@ Line 2 - N: node coordinate - X Y (one node per line).
 
 The text below represents 15 nodes input
 
-``
+```
 15
 27 68
 30 48
@@ -46,7 +46,7 @@ The text below represents 15 nodes input
 45 35
 59 15
 5 6
-``
+```
 
 # Output
 
