@@ -5,7 +5,7 @@ Welcome to the aiml-application-spring-2022 wiki!
 1. Alexander & Maria
 2. Danil & Alina R.
 3. Elena & Alina K.
-4. Daria N. & Nebras
+4. Daria & Nebras
 
 # Assignments
 
