@@ -66,3 +66,12 @@ Picture of the route
 238.53 0
 0 1 6 12 11 14 7 13 4 8 3 9 10 2 5
 ```
+
+# Common team tasks for the course project
+
+0. setup github account
+1. setup AWS Sagemaker Studio Lab environment
+2. find/develop assigned algorithm based using the above mentioned input and output format description
+3. prepare detailed description as a jupyter notebook or in conceptboard with the algorithm explanation, provide link. The description must contain both theory and implementation description
+4. push source code to the git repository
+5. once ready - present results to the group
